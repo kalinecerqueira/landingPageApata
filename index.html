@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APATA - Associação Protetora dos Animais para Tratamento e Adoção</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#topo" class="brand">
+      <img src="img/logo-apata.png" alt="Logo APATA" class="brand-logo">
+      <span class="brand-name">APATA</span>
+    </a>
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#animais">Animais</a>
+    </nav>
+    <a href="#doe" class="btn btn-primary nav-cta">Doe agora</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- topo: título e logo -->
+  <section id="topo" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Associação Protetora dos Animais para Tratamento e Adoção</p>
+        <h1>Transformando a dor do abandono em recomeços.</h1>
+        <p class="hero-sub">A APATA trata, alimenta e divulga adoções responsáveis de cães e gatos abandonados, para que eles encontrem uma família e não voltem para as ruas. Cada doação vira ração, vacina e uma segunda chance.</p>
+        <div class="hero-actions">
+          <a href="#doe" class="btn btn-primary">Quero doar</a>
+          <a href="#sobre" class="btn btn-blue">Conhecer a história</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="img/logo-apata.png" alt="Logo da APATA — Associação Protetora dos Animais para Tratamento e Adoção" class="hero-logo">
+      </div>
+    </div>
+  </section>
+
+  <!-- sobre a ONG -->
+  <section id="sobre" class="sobre">
+    <div class="container sobre-inner">
+      <span class="section-label">Sobre a APATA</span>
+      <h2>Amor que virou ação em Canápolis</h2>
+      <p>Há mais de 7 anos, voluntários de Canápolis se unem para salvar animais das ruas, garantindo ração e remédios muitas vezes do próprio bolso. Com o apoio de parceiros como o veterinário Dr. Lucas Luz, já somamos mais de 400 focinhos salvos, vacinados e castrados apenas no último ano.</p>
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-number" data-count="400" data-prefix="+">+400</span>
+          <span class="stat-label">animais atendidos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="180" data-prefix="+">+180</span>
+          <span class="stat-label">adoções realizadas</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="100" data-suffix="%">100%</span>
+          <span class="stat-label">das doações em cuidado animal</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- carrossel com os animais atendidos -->
+  <section id="animais" class="animais">
+    <div class="container">
+      <span class="section-label">Finais felizes</span>
+      <h2>Histórias que ganharam um novo começo</h2>
+      <p class="section-sub">Nem toda história termina com adoção, mas todas começam com acolhimento. Veja alguns dos cães e gatos que receberam um novo recomeço, seja em uma família definitiva, curados junto aos seus donos ou cuidados todos os dias com ração e saúde.</p>
+
+      <!-- cada .animal-card é um animal. pra adicionar outro é só copiar um card e trocar a foto e o nome.
+           o JS lá embaixo duplica os cards pra o carrossel rodar sem parar -->
+      <div class="animais-carousel" aria-label="Animais que encontraram uma família">
+        <div class="animais-track">
+          <div class="animal-card">
+            <div class="circle-frame">
+              <img src="img/princesa-mae.PNG" alt="Foto da Princesa Mãe" class="circle-frame-img" loading="lazy">
+            </div>
+            <h3>Princesa</h3>
+            <p>Alimentada · Vacinada · Castrada</p>
+          </div>
+          <div class="animal-card">
+            <div class="circle-frame">
+              <img src="img/princesa.PNG" alt="Foto de Princesa" class="circle-frame-img" loading="lazy">
+            </div>
+            <h3>Princesa</h3>
+            <p>Alimentada · Vacinada · Castrada</p>
+          </div>
+          <div class="animal-card">
+            <div class="circle-frame">
+              <img src="img/logo-apata.png" alt="Foto da Rajada" class="circle-frame-img" loading="lazy">
+            </div>
+            <h3>Rajada</h3>
+            <p>Alimentada · Vacinada · Operada</p>
+          </div>
+          <div class="animal-card">
+            <div class="circle-frame">
+              <img src="img/piter.PNG" alt="Foto de Piter" class="circle-frame-img" loading="lazy">
+            </div>
+            <h3>Piter</h3>
+            <p>Resgatado · Operado · Adotado</p>
+          </div>
+          <div class="animal-card">
+            <div class="circle-frame">
+              <img src="img/vitorio.jpeg" alt="Foto de Vitório" class="circle-frame-img" loading="lazy">
+            </div>
+            <h3>Vitório</h3>
+            <p>Resgatado · Tratado · Adotado</p>
+          </div>
+          <div class="animal-card">
+            <div class="circle-frame">
+              <img src="img/sem-nome.PNG" alt="Foto de Cachorrinho JPG" class="circle-frame-img" loading="lazy">
+            </div>
+            <h3>Cachorrinho do JPG</h3>
+            <p>Tosado · Operado</p>
+          </div>
+          <div class="animal-card">
+            <div class="circle-frame">
+              <img src="img/floquinho.jpeg" alt="Foto de Floquinho" class="circle-frame-img" loading="lazy">
+            </div>
+            <h3>Floquinho</h3>
+            <p>Adotado</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- doação por PIX -->
+  <section id="doe" class="doacao">
+    <div class="container doacao-inner">
+      <div class="doacao-texto">
+        <span class="section-label section-label--light">Como ajudar</span>
+        <h2>Sua doação vira comida, remédio e cuidado</h2>
+        <p>Escolha o valor e a frequência. As doações são feitas por PIX e 100% do valor é usado em ração, vacinas e tratamento veterinário dos cães e gatos que atendemos.</p>
+        <p>Doando todo mês, você ajuda a APATA a planejar o cuidado dos animais com mais segurança. Você pode cancelar quando quiser.</p>
+      </div>
+
+      <form class="doacao-card" id="form-doacao" novalidate>
+        <h3 class="doacao-card-title">Fazer uma doação</h3>
+
+        <div class="frequencia-opcoes" role="group" aria-label="Frequência da doação">
+          <button type="button" class="frequencia-btn frequencia-btn--active" data-frequencia="unica" aria-pressed="true">Doação única</button>
+          <button type="button" class="frequencia-btn" data-frequencia="mensal" aria-pressed="false">Doação mensal</button>
+        </div>
+
+        <div class="valor-opcoes" role="group" aria-label="Escolha um valor">
+          <button type="button" class="valor-btn" data-valor="20" aria-pressed="false">R$20,00</button>
+          <button type="button" class="valor-btn valor-btn--active" data-valor="50" aria-pressed="true">R$50,00</button>
+          <button type="button" class="valor-btn" data-valor="100" aria-pressed="false">R$100,00</button>
+          <button type="button" class="valor-btn valor-btn--custom" data-valor="outro" aria-pressed="false">Outro valor</button>
+        </div>
+
+        <div class="valor-outro" id="valor-outro" hidden>
+          <label for="valor-outro-input">Digite o valor da doação (mínimo R$5,00)</label>
+          <div class="valor-outro-campo">
+            <span aria-hidden="true">R$</span>
+            <input type="number" id="valor-outro-input" min="5" step="1" inputmode="numeric" placeholder="0">
+          </div>
+        </div>
+
+        <div class="pagamento-info">
+          <span class="pagamento-icone" aria-hidden="true">🔳</span>
+          <div>
+            <strong>Pagamento via PIX</strong>
+            <p class="pagamento-sub" id="pagamento-sub">Você será levado a um QR Code e a um código PIX copia e cola para concluir a doação.</p>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-doar" id="btn-doar">Doar R$50,00 via PIX</button>
+        <p class="doacao-status" id="doacao-status" role="status" aria-live="polite"></p>
+        <p class="doacao-nota" id="doacao-nota">Doação feita uma única vez. Obrigada por ajudar!</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="img/logo-apata.png" alt="Logo APATA" class="brand-logo">
+      <span>APATA</span>
+    </div>
+    <p class="footer-dev">© 2026 APATA · Todos os direitos reservados. Desenvolvido por Kaline Cerqueira.</p>
+  </div>
+</footer>
+
+
+<script>
+(function () {
+  // quem deixou "reduzir movimento" ligado no sistema não vê as animações
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ===== números que sobem até o valor final (+400, +180...) ===== */
+  var counters = document.querySelectorAll('[data-count]');
+  function animate(el) {
+    var target = +el.dataset.count, prefix = el.dataset.prefix || '', suffix = el.dataset.suffix || '';
+    var dur = 1800, start = null;
+    function tick(t) {
+      if (start === null) start = t;
+      var p = Math.min((t - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = prefix + Math.round(target * eased) + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  if (!reduce && 'IntersectionObserver' in window) {
+    counters.forEach(function (el) {
+      el.textContent = (el.dataset.prefix || '') + '0' + (el.dataset.suffix || '');
+    });
+    var io = new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { animate(e.target); obs.unobserve(e.target); }
+      });
+    }, { threshold: 0.6 });
+    counters.forEach(function (el) { io.observe(el); });
+  }
+
+  /* ===== carrossel ===== */
+  var track = document.querySelector('.animais-track');
+  if (track && !reduce) {
+    // copio todos os cards e coloco no final, assim quando chega na metade a animação volta pro início sem pular
+    Array.prototype.slice.call(track.children).forEach(function (card) {
+      var clone = card.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      track.appendChild(clone);
+    });
+    track.classList.add('is-running');
+  }
+
+  /* ===== formulário de doação =====
+     aqui só guardo o valor e a frequência que a pessoa escolheu e atualizo os textos.
+     o pagamento de verdade ainda não está ligado: quando eu fizer o backend do PIX,
+     é só definir window.APATA_INICIAR_DOACAO = function (doacao) { ... }
+     que recebe { valor, frequencia } ("unica" ou "mensal"). */
+  var form = document.getElementById('form-doacao');
+  if (form) {
+    var estado = { valor: 50, frequencia: 'unica' };
+    var btnDoar = document.getElementById('btn-doar');
+    var outroBox = document.getElementById('valor-outro');
+    var outroInput = document.getElementById('valor-outro-input');
+    var status = document.getElementById('doacao-status');
+    var nota = document.getElementById('doacao-nota');
+    var sub = document.getElementById('pagamento-sub');
+    var MIN = 5; // valor mínimo aceito, em reais
+
+    // textos que mudam conforme a frequência escolhida
+    var textos = {
+      unica: { nota: 'Doação feita uma única vez. Obrigada por ajudar!',
+               sub: 'Você será levado a um QR Code e a um código PIX copia e cola para concluir a doação.' },
+      mensal: { nota: 'Você pode cancelar a doação mensal a qualquer momento, direto pelo app do seu banco.',
+                sub: 'Doações mensais usam o PIX Automático: você autoriza uma vez no app do banco e a doação se repete todo mês.' }
+    };
+    function fmt(v) { return 'R$ ' + String(v).replace('.', ','); }
+    // refaz o texto do botão, da nota e desabilita se o valor for menor que o mínimo
+    function atualizar() {
+      var ok = estado.valor >= MIN;
+      btnDoar.disabled = !ok;
+      btnDoar.textContent = ok
+        ? (estado.frequencia === 'mensal' ? 'Doar ' + fmt(estado.valor) + ' por mês via PIX' : 'Doar ' + fmt(estado.valor) + ' via PIX')
+        : 'Informe um valor a partir de R$ ' + MIN;
+      nota.textContent = textos[estado.frequencia].nota;
+      sub.textContent = textos[estado.frequencia].sub;
+      status.textContent = '';
+    }
+    // deixa só o botão clicado como ativo (classe + aria-pressed)
+    function marcar(botoes, ativo, cls) {
+      botoes.forEach(function (b) {
+        var on = b === ativo;
+        b.classList.toggle(cls, on);
+        b.setAttribute('aria-pressed', on);
+      });
+    }
+    var freqBtns = form.querySelectorAll('[data-frequencia]');
+    var valBtns = form.querySelectorAll('[data-valor]');
+    freqBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        estado.frequencia = b.dataset.frequencia;
+        marcar(freqBtns, b, 'frequencia-btn--active');
+        atualizar();
+      });
+    });
+    valBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        marcar(valBtns, b, 'valor-btn--active');
+        if (b.dataset.valor === 'outro') {
+          outroBox.hidden = false;
+          outroInput.focus();
+          estado.valor = parseFloat(outroInput.value) || 0;
+        } else {
+          outroBox.hidden = true;
+          estado.valor = +b.dataset.valor;
+        }
+        atualizar();
+      });
+    });
+    outroInput.addEventListener('input', function () {
+      estado.valor = parseFloat(outroInput.value) || 0;
+      atualizar();
+    });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (estado.valor < MIN) return;
+      // se o pagamento já estiver conectado chama ele, senão só mostra o aviso
+      if (typeof window.APATA_INICIAR_DOACAO === 'function') {
+        window.APATA_INICIAR_DOACAO({ valor: estado.valor, frequencia: estado.frequencia });
+      } else {
+        status.textContent = 'O pagamento por PIX será ativado em breve. Obrigada pelo carinho!';
+      }
+    });
+    atualizar();
+  }
+})();
+</script>
+
+</body>
+</html>
